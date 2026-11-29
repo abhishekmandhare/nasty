@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Nasty.Server/Nasty.Server.csproj" />
+  <Project Path="Nasty.Tests/Nasty.Tests.csproj" />
+</Solution>

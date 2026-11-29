@@ -1,0 +1,10 @@
+# Run on TrueNAS: copy this + .env to a dataset, then `docker compose up -d`
+# (or paste into TrueNAS Apps → Discover → Custom App → Install via YAML).
+services:
+  nasty-server:
+    image: ghcr.io/${GITHUB_REPOSITORY_OWNER:-abhishekmandhare}/nasty-server:latest
+    container_name: nasty-server
+    restart: unless-stopped
+    ports:
+      - "5080:5080"
+    env_file: .env
